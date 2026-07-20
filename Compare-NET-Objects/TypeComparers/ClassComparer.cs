@@ -39,8 +39,13 @@ namespace KellermanSoftware.CompareNetObjects.TypeComparers
         /// </summary>
         public override void CompareType(CompareParms parms)
         {
+            if (parms.Config.MaxObjectDepth > 0
+                && parms.Result.CurrentObjectDepth >= parms.Config.MaxObjectDepth)
+                return;
+
             try
             {
+                parms.Result.CurrentObjectDepth++;
                 parms.Result.AddParent(parms.Object1);
                 parms.Result.AddParent(parms.Object2);
 
@@ -72,6 +77,7 @@ namespace KellermanSoftware.CompareNetObjects.TypeComparers
             }
             finally
             {
+                parms.Result.CurrentObjectDepth--;
                 parms.Result.RemoveParent(parms.Object1);
                 parms.Result.RemoveParent(parms.Object2);
             }

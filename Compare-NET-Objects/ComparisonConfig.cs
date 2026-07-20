@@ -21,6 +21,7 @@ namespace KellermanSoftware.CompareNetObjects
         #region Class Variables
         private Action<Difference> _differenceCallback;
         private int _maxStructDepth;
+        private int _maxObjectDepth;
         #endregion
 
         #region Constructors
@@ -111,6 +112,19 @@ namespace KellermanSoftware.CompareNetObjects
                 _maxStructDepth = value;
             }
         }
+
+        /// <summary>
+        /// When comparing classes, the maximum depth to compare children. Default is 5. Set to 0 for unlimited.
+        /// </summary>
+#if !NETSTANDARD
+        [DataMember]
+#endif
+        public int MaxObjectDepth
+        {
+            get { return _maxObjectDepth; }
+            set { _maxObjectDepth = value; }
+        }
+
 
         /// <summary>
         /// If true, unknown object types will be ignored instead of throwing an exception.  The default is false.
@@ -678,6 +692,7 @@ namespace KellermanSoftware.CompareNetObjects
             CollectionMatchingSpec = new Dictionary<Type, IEnumerable<string>>();
             IgnoreUnknownObjectTypes = false;
             MaxStructDepth = 2;
+            MaxObjectDepth = 5;
             CaseSensitive = true;
             IgnoreStringLeadingTrailingWhitespace = false;
             IgnoreMissingProperties = true;
