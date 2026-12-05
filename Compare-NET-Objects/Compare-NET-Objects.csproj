@@ -24,8 +24,8 @@
     <AssemblyVersion>4.85.0.0</AssemblyVersion>
     <NeutralLanguage>en-US</NeutralLanguage>    
     <Company>Kellerman Software</Company>
-    <PackageReleaseNotes>Compare Dictionaries with Enum key</PackageReleaseNotes>
-    <Copyright>Copyright © 2025</Copyright>
+    <PackageReleaseNotes>Change caching to concurrent dictionary</PackageReleaseNotes>
+    <Copyright>Copyright © 2026</Copyright>
     <FileVersion>4.85.0.0</FileVersion>
     
     <PackageLicenseFile>License.txt</PackageLicenseFile>
