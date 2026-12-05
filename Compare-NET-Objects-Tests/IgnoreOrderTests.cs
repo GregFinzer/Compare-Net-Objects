@@ -1578,7 +1578,7 @@ namespace KellermanSoftware.CompareNetObjectsTests
 
             var lists = JsonConvert.DeserializeObject<List<int>?[]>(serializedLists);
 
-            var model = lists.Reverse().ToList();
+            var model = lists.AsEnumerable().Reverse().ToList();
             var deserializedGraph = new EnumerableOfSomething(model);
 
             // Assert.
@@ -1617,7 +1617,7 @@ namespace KellermanSoftware.CompareNetObjectsTests
 
             var arrays = JsonConvert.DeserializeObject<int[]?[]>(serializedLists);
 
-            var model = arrays.Reverse().ToArray();
+            var model = arrays.AsEnumerable().Reverse().ToArray();
             var deserializedGraph = new EnumerableOfSomething(model);
 
             // Assert.
@@ -1656,7 +1656,7 @@ namespace KellermanSoftware.CompareNetObjectsTests
 
             var enumerables = JsonConvert.DeserializeObject<int[]?[]>(serializedLists);
 
-            var model = enumerables.Reverse().Select(x => x?.ToTrueEnumerable()).ToArray();
+            var model = enumerables.AsEnumerable().Reverse().Select(x => x?.ToTrueEnumerable()).ToArray();
             var deserializedGraph = new EnumerableOfSomething(model);
 
             // Assert.
@@ -1699,7 +1699,7 @@ namespace KellermanSoftware.CompareNetObjectsTests
 
             var lists = JsonConvert.DeserializeObject<int[]?[]>(serializedLists);
 
-            var model = lists.Reverse().ToList();
+            var model = lists.AsEnumerable().Reverse().ToList();
             var deserializedGraph = new ListOfSomething(model);
 
             // Assert.
@@ -1738,7 +1738,7 @@ namespace KellermanSoftware.CompareNetObjectsTests
 
             var arrays = JsonConvert.DeserializeObject<int[]?[]>(serializedLists);
 
-            var model = arrays.Reverse().ToList();
+            var model = arrays.AsEnumerable().Reverse().ToList();
             var deserializedGraph = new ListOfSomething(model);
 
             // Assert.
@@ -1820,7 +1820,7 @@ namespace KellermanSoftware.CompareNetObjectsTests
 
             var lists = JsonConvert.DeserializeObject<List<int>?[]>(serializedLists);
 
-            var model = lists.Reverse().ToArray();
+            var model = lists.AsEnumerable().Reverse().ToArray();
             var deserializedGraph = new ArrayOfSomething(model);
 
             // Assert.
@@ -1859,7 +1859,7 @@ namespace KellermanSoftware.CompareNetObjectsTests
 
             var lists = JsonConvert.DeserializeObject<int[]?[]>(serializedLists);
 
-            var model = lists.Reverse().ToArray();
+            var model = lists.AsEnumerable().Reverse().ToArray();
             var deserializedGraph = new ArrayOfSomething(model);
 
             // Assert.
@@ -1898,7 +1898,7 @@ namespace KellermanSoftware.CompareNetObjectsTests
 
             var lists = JsonConvert.DeserializeObject<int[]?[]>(serializedLists);
 
-            var model = lists.Reverse().Select(x => x?.ToTrueEnumerable()).ToArray();
+            var model = lists.AsEnumerable().Reverse().Select(x => x?.ToTrueEnumerable()).ToArray();
             var deserializedGraph = new ArrayOfSomething(model);
 
             // Assert.
