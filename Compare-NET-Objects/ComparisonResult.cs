@@ -37,6 +37,7 @@ namespace KellermanSoftware.CompareNetObjects
         /// Keep track of the depth of structs being compared.  Used with ComparisonConfig.MaxStructDepth
         /// </summary>
         internal int CurrentStructDepth { get; set; }
+        internal int CurrentObjectDepth { get; set; }
 
         /// <summary>
         /// Configuration
