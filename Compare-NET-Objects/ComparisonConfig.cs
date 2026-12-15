@@ -114,7 +114,7 @@ namespace KellermanSoftware.CompareNetObjects
         }
 
         /// <summary>
-        /// When comparing classes, the maximum depth to compare children. Default is 5. Set to 0 for unlimited.
+        /// When comparing classes, the maximum depth to compare children. Default is 0 which is unlimited.
         /// </summary>
 #if !NETSTANDARD
         [DataMember]
@@ -692,7 +692,7 @@ namespace KellermanSoftware.CompareNetObjects
             CollectionMatchingSpec = new Dictionary<Type, IEnumerable<string>>();
             IgnoreUnknownObjectTypes = false;
             MaxStructDepth = 2;
-            MaxObjectDepth = 5;
+            MaxObjectDepth = 0; // 0 means unlimited
             CaseSensitive = true;
             IgnoreStringLeadingTrailingWhitespace = false;
             IgnoreMissingProperties = true;

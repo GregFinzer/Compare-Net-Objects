@@ -20,13 +20,13 @@
     <PackageTags>compare comparison equality equal deep objects difference compareobjects deepequal deepequals</PackageTags>
     <Description>What you have been waiting for. Perform a deep compare of any two .NET objects using reflection. Shows the differences between the two objects.</Description>
     <Authors>gfinzer</Authors>
-    <Version>4.85.0</Version>
-    <AssemblyVersion>4.85.0.0</AssemblyVersion>
+    <Version>4.86.0</Version>
+    <AssemblyVersion>4.86.0.0</AssemblyVersion>
     <NeutralLanguage>en-US</NeutralLanguage>    
     <Company>Kellerman Software</Company>
-    <PackageReleaseNotes>Change caching to concurrent dictionary</PackageReleaseNotes>
+    <PackageReleaseNotes>Previous contribution changed the default Max Depth to 5. It is now set back to unlimited.</PackageReleaseNotes>
     <Copyright>Copyright © 2026</Copyright>
-    <FileVersion>4.85.0.0</FileVersion>
+    <FileVersion>4.86.0.0</FileVersion>
     
     <PackageLicenseFile>License.txt</PackageLicenseFile>
     <PackageIcon>NuGetIcon.png</PackageIcon>
